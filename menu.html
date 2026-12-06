@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu | Blackstone Multicuisine Veg Restaurant</title>
+<meta name="description" content="Pure vegetarian multicuisine menu: paneer dishes, gravies, dum biryani, mojitos, cold coffee and desserts.">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body class="page-menu">
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Black<span>Stone</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="book-table.html">Book Table</a></li>
+        <li><a href="function-booking.html">Function Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Our menu</h1>
+      <p class="lead">Pure vegetarian, all of it. Indian, Chinese and Italian, with plenty of paneer.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="search">
+          <label class="vh" for="menu-search">Search the menu</label>
+          <input id="menu-search" type="search" placeholder="Search dishes" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <p class="count" id="menu-count" aria-live="polite"></p>
+      <div class="menu-grid" id="menu-grid"></div>
+
+      <div class="empty" id="menu-empty" hidden>
+        <p id="menu-empty-text"></p>
+        <button class="btn ghost" id="menu-clear" type="button">Show all dishes</button>
+      </div>
+
+      <noscript><p class="muted">Please turn on JavaScript to see the menu, or call <a href="tel:+918983792701">89837 92701</a>.</p></noscript>
+
+      <div class="panel menu-note">
+        <div>
+          <h3>Looking for something else?</h3>
+          <p class="muted">This is a selection of our dishes. Ask at the table, or call us for the full menu and today’s specials.</p>
+        </div>
+        <div class="cta">
+          <a class="btn" href="book-table.html">Book a table</a>
+          <a class="btn ghost" id="swiggy-link" href="#" rel="noopener" hidden>Order on Swiggy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row">
+      <div><a class="logo" href="index.html">Black<span>Stone</span></a><p style="margin-top:.6rem;max-width:20rem">The Multicuisine Veg Restaurant</p></div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="book-table.html">Book Table</a></li>
+        <li><a href="function-booking.html">Function Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+      <ul><li><a href="tel:+918983792701">89837 92701</a></li><li><a href="https://www.instagram.com/blackstone_veg_restaurant" rel="noopener">Instagram</a></li></ul>
+    </div>
+    <details class="music-credits">
+      <summary>Music credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kool_Kats_(MacLeod,_Kevin)_(ISRC_USUAN1100601).oga" target="_blank" rel="noopener noreferrer">Kool Kats</a> by Kevin MacLeod, licensed under <a href="https://creativecommons.org/licenses/by/3.0/us/" target="_blank" rel="noopener noreferrer">CC BY 3.0 US</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tiki_Bar_Mixer_by_Kevin_MacLeod.ogg" target="_blank" rel="noopener noreferrer">Tiki Bar Mixer</a> by Kevin MacLeod, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Rainy_Mood_and_Jazz_Music_by_Tripacer.oga" target="_blank" rel="noopener noreferrer">Rainy Mood and Jazz</a> by Tripacer, public domain.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:DreamHeaven_-_Aesthetic.ogg" target="_blank" rel="noopener noreferrer">Aesthetic</a> by DreamHeaven, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:MusicLFiles_-_Painful_Path_to_the_Light.ogg" target="_blank" rel="noopener noreferrer">Painful Path to the Light</a> by MusicLFiles, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+      </ul>
+    </details>
+    <p class="small">© 2026 Blackstone The Multicuisine Veg Restaurant</p>
+    <div class="creator-credit">
+      <p class="creator-byline">Created by <strong>Kaustubh Rathod</strong></p>
+      <div class="creator-links">
+        <span>Contact:</span>
+        <a href="tel:+918983792701">8983792701</a>
+        <a href="mailto:kaustubhrathod12@gmail.com">Email:- kaustubhrathod12@gmail.com</a>
+        <span>Visit our website :-</span>
+        <a class="creator-site-btn" href="https://kaustubh-rathod-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">KR_&amp;tudio</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/music-player.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

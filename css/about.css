@@ -1,0 +1,70 @@
+/* About page only. Shared layout and components live in style.css. */
+.expect
+{
+    min-height:100%;
+    background:linear-gradient(145deg,rgba(240,160,44,.07),transparent 58%),var(--bg);
+    transition:transform .2s,border-color .2s;
+}
+
+.expect:hover
+{
+    transform:translateY(-3px);
+    border-color:rgba(240,160,44,.5);
+}
+
+.expect h3
+{
+    color:var(--accent);
+}
+
+.expect p
+{
+    margin-top:.65rem;
+    color:var(--muted);
+}
+
+.page-about .section-head
+{
+    align-items:center;
+}
+
+.page-about .info-list.panel
+{
+    padding:clamp(1.5rem,4vw,2.25rem);
+}
+
+.page-about .reveal
+{
+    opacity:0;
+    transform:translateY(16px);
+    transition:opacity .55s ease,transform .55s ease;
+}
+
+.page-about .reveal.is-visible
+{
+    opacity:1;
+    transform:none;
+}
+
+@media (max-width:640px)
+{
+    .expect
+    {
+        min-height:0;
+    }
+
+    .page-about .quote
+    {
+        padding:1.25rem;
+    }
+}
+
+@media (prefers-reduced-motion:reduce)
+{
+    .page-about .reveal
+    {
+        opacity:1;
+        transform:none;
+        transition:none;
+    }
+}

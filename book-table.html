@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book a table | Blackstone Multicuisine Veg Restaurant</title>
+<meta name="description" content="Request a table at Blackstone in Padegaon, Chhatrapati Sambhajinagar. Garden seating, private dining room and group bookings.">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/book-table.css">
+</head>
+<body class="page-book-table">
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Black<span>Stone</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="book-table.html" aria-current="page">Book Table</a></li>
+        <li><a href="function-booking.html">Function Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Book a table</h1>
+      <p class="lead">Tell us when you’re coming and we’ll save you a seat. Walk-ins are always welcome too.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap book-layout">
+      <figure class="panel restaurant-plan">
+        <img src="assets/images/restaurant-floorplan.png" alt="Top-down view of the restaurant showing open-air garden seating, indoor hall, main and small stages, restrooms, counter, kitchen and entrance">
+        <figcaption>Illustrative seating plan based on the restaurant layout. Ask our team to confirm current seating availability.</figcaption>
+      </figure>
+
+      <form class="panel form" id="book-form" novalidate>
+        <div class="field">
+          <label for="b-name">Your name</label>
+          <input id="b-name" type="text" autocomplete="name" required>
+          <p class="err" id="e-name" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="b-phone">Phone number</label>
+          <input id="b-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required>
+          <p class="err" id="e-phone" hidden></p>
+        </div>
+
+        <div class="row2">
+          <div class="field">
+            <label for="b-date">Date</label>
+            <input id="b-date" type="date" required>
+            <p class="err" id="e-date" hidden></p>
+          </div>
+          <div class="field">
+            <label for="b-time">Time</label>
+            <input id="b-time" type="time" max="22:59" required>
+            <p class="err" id="e-time" hidden></p>
+          </div>
+        </div>
+
+        <div class="row2">
+          <div class="field">
+            <label for="b-guests">Guests</label>
+            <select id="b-guests" required>
+              <option value="">Choose</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+              <option>9</option><option>10</option><option>11</option><option>12</option>
+              <option value="13+">13 or more</option>
+            </select>
+            <p class="err" id="e-guests" hidden></p>
+          </div>
+          <div class="field">
+            <label for="b-seating">Seating</label>
+            <select id="b-seating">
+              <option>No preference</option>
+              <option>Garden</option>
+              <option>Indoor</option>
+              <option>Private dining room</option>
+            </select>
+          </div>
+        </div>
+        <p class="hint" id="guest-hint" hidden></p>
+
+        <div class="field">
+          <label for="b-notes">Anything we should know? (optional)</label>
+          <textarea id="b-notes" rows="3" placeholder="Birthday, high chair, allergies"></textarea>
+        </div>
+
+        <button class="btn" type="submit">Open WhatsApp to send request</button>
+        <p class="hint">WhatsApp opens with your booking details ready. Tap Send there; your table is confirmed once we reply.</p>
+        <div class="result" id="book-result" role="status" hidden></div>
+      </form>
+
+      <aside class="panel visit-panel">
+        <h2 class="side-title">Visit us</h2>
+        <dl class="info-list">
+          <div><dt>Open</dt><dd>Until 11 PM</dd></div>
+          <div><dt>Call</dt><dd><a href="tel:+918983792701">89837 92701</a></dd></div>
+          <div><dt>Address</dt><dd>Nashik Highway, near Police Colony, Padegaon, Chhatrapati Sambhajinagar, Maharashtra</dd></div>
+          <div><dt>Good to know</dt><dd>Garden seating and a private dining room are available. For groups, call ahead so we can plan the space.</dd></div>
+        </dl>
+        <div class="cta" style="margin-top:1.5rem">
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Blackstone+Multicuisine+Veg+Restaurant+Padegaon" rel="noopener">Get directions</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row">
+      <div><a class="logo" href="index.html">Black<span>Stone</span></a><p style="margin-top:.6rem;max-width:20rem">The Multicuisine Veg Restaurant</p></div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="book-table.html" aria-current="page">Book Table</a></li>
+        <li><a href="function-booking.html">Function Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+      <ul><li><a href="tel:+918983792701">89837 92701</a></li><li><a href="https://www.instagram.com/blackstone_veg_restaurant" rel="noopener">Instagram</a></li></ul>
+    </div>
+    <details class="music-credits">
+      <summary>Music credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kool_Kats_(MacLeod,_Kevin)_(ISRC_USUAN1100601).oga" target="_blank" rel="noopener noreferrer">Kool Kats</a> by Kevin MacLeod, licensed under <a href="https://creativecommons.org/licenses/by/3.0/us/" target="_blank" rel="noopener noreferrer">CC BY 3.0 US</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tiki_Bar_Mixer_by_Kevin_MacLeod.ogg" target="_blank" rel="noopener noreferrer">Tiki Bar Mixer</a> by Kevin MacLeod, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Rainy_Mood_and_Jazz_Music_by_Tripacer.oga" target="_blank" rel="noopener noreferrer">Rainy Mood and Jazz</a> by Tripacer, public domain.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:DreamHeaven_-_Aesthetic.ogg" target="_blank" rel="noopener noreferrer">Aesthetic</a> by DreamHeaven, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:MusicLFiles_-_Painful_Path_to_the_Light.ogg" target="_blank" rel="noopener noreferrer">Painful Path to the Light</a> by MusicLFiles, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+      </ul>
+    </details>
+    <p class="small">© 2026 Blackstone The Multicuisine Veg Restaurant</p>
+    <div class="creator-credit">
+      <p class="creator-byline">Created by <strong>Kaustubh Rathod</strong></p>
+      <div class="creator-links">
+        <span>Contact:</span>
+        <a href="tel:+918983792701">8983792701</a>
+        <a href="mailto:kaustubhrathod12@gmail.com">Email:- kaustubhrathod12@gmail.com</a>
+        <span>Visit our website :-</span>
+        <a class="creator-site-btn" href="https://kaustubh-rathod-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">KR_&amp;tudio</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/music-player.js"></script>
+<script src="js/book-table.js"></script>
+</body>
+</html>

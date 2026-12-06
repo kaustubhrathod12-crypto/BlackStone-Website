@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Function booking | Blackstone Multicuisine Veg Restaurant</title>
+<meta name="description" content="Plan a vegetarian family function, celebration or group gathering at Blackstone in Padegaon. Explore menu ideas and request an event quote.">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/function-booking.css">
+</head>
+<body class="page-function-booking">
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Black<span>Stone</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="book-table.html">Book Table</a></li>
+        <li><a href="function-booking.html" aria-current="page">Function Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="function-hero">
+    <div class="wrap function-hero-copy">
+      <p class="eyebrow">Good food, good company</p>
+      <h1>Make it a <em>gathering</em></h1>
+      <p class="lead">Bring your people together for a birthday, family celebration or special occasion. We’ll help you plan the space and vegetarian menu.</p>
+      <div class="cta">
+        <a class="btn" href="#request">Plan your function</a>
+        <a class="btn ghost" href="#menu-ideas">Explore menu ideas</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="function-story" aria-labelledby="function-story-title">
+    <div class="wrap story-content">
+      <p class="eyebrow">Your occasion, our table</p>
+      <h2 id="function-story-title">Room to celebrate</h2>
+      <p>From a close family dinner to a bigger get-together, Blackstone offers indoor dining, garden seating and a private dining room. Share your date and guest count so our team can check availability and help shape the booking.</p>
+      <ul class="perks">
+        <li>Indoor and garden seating</li>
+        <li>Private dining room</li>
+        <li>Pure vegetarian menu</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" id="menu-ideas">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">A few crowd favourites</p>
+          <h2>Build a menu to share</h2>
+        </div>
+        <p>These are ideas from our regular menu. Tell us what your guests enjoy and we’ll confirm suitable dishes and availability with you.</p>
+      </div>
+      <div class="grid dish-grid">
+        <article class="card">
+          <div class="media"><img src="assets/images/paneer-laccha.jpg" alt="Paneer curry served with naan" loading="lazy"></div>
+          <div class="t"><h3>Paneer Laccha</h3><p>A rich paneer curry for the centre of the table.</p></div>
+        </article>
+        <article class="card">
+          <div class="media"><img src="assets/images/veg-lababdar.jpg" alt="Mixed vegetable curry" loading="lazy"></div>
+          <div class="t"><h3>Veg Lababdar</h3><p>A creamy mixed-vegetable favourite.</p></div>
+        </article>
+        <article class="card">
+          <div class="media"><img src="assets/images/dum-biryani.jpg" alt="Vegetable dum biryani" loading="lazy"></div>
+          <div class="t"><h3>Veg Dum Biryani</h3><p>Fragrant rice and vegetables, made for sharing.</p></div>
+        </article>
+      </div>
+      <p class="price-note"><strong>Planning estimate:</strong> Typical spend is around ₹200–₹400 per person. Function menus, final pricing and availability depend on your choices and guest count; please request a quote from our team.</p>
+    </div>
+  </section>
+
+  <section class="section" id="request">
+    <div class="wrap request-layout">
+      <div class="request-copy">
+        <p class="eyebrow">Let’s make a plan</p>
+        <h2>Request a function booking</h2>
+        <p class="lead">Send us the basics and we’ll follow up to discuss availability, menu and pricing. Your date is not confirmed until our team replies.</p>
+        <div class="panel contact-note">
+          <h3>Prefer to talk?</h3>
+          <p>Call <a href="tel:+918983792701">89837 92701</a> and we’ll help you plan.</p>
+        </div>
+      </div>
+
+      <form class="panel function-form" id="function-form">
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Phone number</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="f-date">Preferred date</label>
+            <input id="f-date" name="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="f-guests">Expected guests</label>
+            <input id="f-guests" name="guests" type="number" min="1" inputmode="numeric" required>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="f-occasion">Occasion</label>
+            <select id="f-occasion" name="occasion" required>
+              <option value="">Choose an occasion</option>
+              <option>Birthday</option>
+              <option>Family celebration</option>
+              <option>Anniversary</option>
+              <option>Corporate gathering</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-space">Preferred space</label>
+            <select id="f-space" name="space">
+              <option>No preference</option>
+              <option>Garden seating</option>
+              <option>Indoor dining</option>
+              <option>Private dining room</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-notes">Menu ideas or other details <span class="muted">(optional)</span></label>
+          <textarea id="f-notes" name="notes" rows="4" maxlength="500" placeholder="Favourite dishes, preferred time, dietary needs"></textarea>
+        </div>
+        <button class="btn" type="submit">Continue to WhatsApp</button>
+        <p class="hint">WhatsApp opens with your request ready to send. We’ll confirm details and pricing with you directly.</p>
+        <div class="result" id="function-result" role="status" hidden></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row">
+      <div><a class="logo" href="index.html">Black<span>Stone</span></a><p style="margin-top:.6rem;max-width:20rem">The Multicuisine Veg Restaurant</p></div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="book-table.html">Book Table</a></li>
+        <li><a href="function-booking.html" aria-current="page">Function Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+      <ul><li><a href="tel:+918983792701">89837 92701</a></li><li><a href="https://www.instagram.com/blackstone_veg_restaurant" rel="noopener">Instagram</a></li></ul>
+    </div>
+    <details class="music-credits">
+      <summary>Music credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kool_Kats_(MacLeod,_Kevin)_(ISRC_USUAN1100601).oga" target="_blank" rel="noopener noreferrer">Kool Kats</a> by Kevin MacLeod, licensed under <a href="https://creativecommons.org/licenses/by/3.0/us/" target="_blank" rel="noopener noreferrer">CC BY 3.0 US</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tiki_Bar_Mixer_by_Kevin_MacLeod.ogg" target="_blank" rel="noopener noreferrer">Tiki Bar Mixer</a> by Kevin MacLeod, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Rainy_Mood_and_Jazz_Music_by_Tripacer.oga" target="_blank" rel="noopener noreferrer">Rainy Mood and Jazz</a> by Tripacer, public domain.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:DreamHeaven_-_Aesthetic.ogg" target="_blank" rel="noopener noreferrer">Aesthetic</a> by DreamHeaven, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:MusicLFiles_-_Painful_Path_to_the_Light.ogg" target="_blank" rel="noopener noreferrer">Painful Path to the Light</a> by MusicLFiles, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li>
+      </ul>
+    </details>
+    <p class="small">© 2026 Blackstone The Multicuisine Veg Restaurant</p>
+    <div class="creator-credit">
+      <p class="creator-byline">Created by <strong>Kaustubh Rathod</strong></p>
+      <div class="creator-links">
+        <span>Contact:</span>
+        <a href="tel:+918983792701">8983792701</a>
+        <a href="mailto:kaustubhrathod12@gmail.com">Email:- kaustubhrathod12@gmail.com</a>
+        <span>Visit our website :-</span>
+        <a class="creator-site-btn" href="https://kaustubh-rathod-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">KR_&amp;tudio</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/music-player.js"></script>
+<script src="js/function-booking.js"></script>
+</body>
+</html>

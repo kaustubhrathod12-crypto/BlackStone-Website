@@ -1,0 +1,182 @@
+/* Booking page only. */
+.page-book-table .page-hero
+{
+    display:flex;
+    align-items:center;
+    min-height:calc(100vh - var(--header-h));
+    background:
+        linear-gradient(90deg,rgba(15,15,15,.84),rgba(15,15,15,.48) 58%,rgba(15,15,15,.3)),
+        linear-gradient(0deg,rgba(15,15,15,.38),rgba(15,15,15,.24)),
+        url("../assets/images/book-table-hero.jpg") center 52%/cover no-repeat;
+}
+
+.page-book-table .page-hero h1
+{
+    text-shadow:0 2px 12px rgba(0,0,0,.45);
+}
+
+.page-book-table .page-hero .lead
+{
+    color:#f3eee6;
+    text-shadow:0 1px 5px rgba(0,0,0,.75);
+}
+
+.book-layout
+{
+    display:grid;
+    grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    grid-template-areas:
+        "plan form"
+        "visit visit";
+    gap:clamp(1.5rem,5vw,3.5rem);
+    align-items:start;
+}
+
+.restaurant-plan
+{
+    grid-area:plan;
+    min-width:0;
+    margin:0;
+    padding:clamp(.85rem,2vw,1.2rem);
+}
+
+.restaurant-plan img
+{
+    display:block;
+    width:100%;
+    border-radius:4px;
+}
+
+.restaurant-plan figcaption
+{
+    margin-top:.85rem;
+    color:var(--muted);
+    font-size:.9rem;
+    line-height:1.5;
+}
+
+.form
+{
+    grid-area:form;
+    display:grid;
+    gap:1.2rem;
+}
+
+.field
+{
+    display:grid;
+    gap:.4rem;
+}
+
+.field label
+{
+    color:var(--text);
+    font-weight:600;
+}
+
+.field input,.field select,.field textarea
+{
+    width:100%;
+    min-height:48px;
+    padding:.7rem .85rem;
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:#11100f;
+    color:var(--text);
+    font:inherit;
+}
+
+.field textarea
+{
+    min-height:6rem;
+    resize:vertical;
+}
+
+.field input::placeholder,.field textarea::placeholder
+{
+    color:#857d73;
+}
+
+.field input:focus,.field select:focus,.field textarea:focus
+{
+    border-color:var(--accent);
+    outline:2px solid rgba(240,160,44,.2);
+}
+
+.field input[aria-invalid="true"],.field select[aria-invalid="true"],.field textarea[aria-invalid="true"]
+{
+    border-color:#e87969;
+}
+
+.row2
+{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:1rem;
+}
+
+.err
+{
+    color:#ff9b8b;
+    font-size:.9rem;
+}
+
+.hint
+{
+    color:var(--muted);
+    font-size:.92rem;
+}
+
+.form > .btn
+{
+    width:100%;
+    font:600 1rem var(--body);
+    cursor:pointer;
+    border-radius:999px;
+}
+
+.result
+{
+    padding:1rem;
+    border:1px solid rgba(88,184,116,.45);
+    border-radius:4px;
+    background:rgba(88,184,116,.1);
+    color:#b9e8c5;
+}
+
+.book-layout aside
+{
+    grid-area:visit;
+}
+
+.side-title
+{
+    margin-bottom:1.5rem;
+    font-size:clamp(1.8rem,4vw,2.4rem);
+}
+
+.book-layout aside .info-list
+{
+    gap:1.25rem;
+}
+
+@media (max-width:760px)
+{
+    .book-layout
+    {
+        grid-template-columns:1fr;
+        grid-template-areas:
+            "plan"
+            "form"
+            "visit";
+    }
+
+}
+
+@media (max-width:480px)
+{
+    .row2
+    {
+        grid-template-columns:1fr;
+    }
+}
